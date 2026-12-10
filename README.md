@@ -1,9 +1,12 @@
 # AI Fitness Form Corrector 🏋️‍♂️
 
-\<p align="center">   \<strong>An AI-powered fitness coaching system that helps users train smarter through Computer Vision, Machine Learning, and intelligent feedback.\</strong> \</p>
+<p align="center">
+  <strong>An AI-powered fitness coaching system that helps users train smarter through Computer Vision, Machine Learning, and intelligent feedback.</strong>
+</p>
 
-\<p align="center">   \<a href="[https://ai-form-corrector-eui.azurewebsites.net/](https://ai-form-corrector-eui.azurewebsites.net/)">🌐 Live Demo\</a> \</p>
-
+<p align="center">
+  <a href="https://ai-form-corrector-eui.azurewebsites.net/">🌐 Live Demo</a> •
+</p>
 ---
 
 ## 📌 Project Overview
