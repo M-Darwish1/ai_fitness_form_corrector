@@ -1,0 +1,11 @@
+Android/*
+!Android/assetlinks.json
+Releases/
+Website/web/frontend/node_modules/
+Website/web/frontend/src/
+**/__pycache__/
+**/*.pyc
+**/*.db
+**/*.db-*
+**/.env*
+**/cloudflare*

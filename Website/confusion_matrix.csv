@@ -1,0 +1,9 @@
+﻿Actual / Predicted,curl,deadlift,lunge,plank,pullup,pushup,shoulder_press,squat
+curl,56,0,0,0,1,1,0,2
+deadlift,0,25,1,1,0,0,0,0
+lunge,0,0,21,0,0,0,0,0
+plank,0,0,0,63,0,1,0,1
+pullup,0,0,0,0,34,0,0,0
+pushup,0,0,0,0,0,46,0,0
+shoulder_press,0,0,0,0,1,0,28,1
+squat,0,0,0,0,0,0,0,51

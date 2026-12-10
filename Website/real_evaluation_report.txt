@@ -1,0 +1,33 @@
+REAL RESERVED WINDOWS ONLY
+Total samples: 334
+
+CONFUSION MATRIX
+Rows = Actual | Columns = Predicted
+
+                            curl        deadlift           lunge           plank          pullup          pushup  shoulder_press           squat
+curl                          56               0               0               0               1               1               0               2
+deadlift                       0              25               1               1               0               0               0               0
+lunge                          0               0              21               0               0               0               0               0
+plank                          0               0               0              63               0               1               0               1
+pullup                         0               0               0               0              34               0               0               0
+pushup                         0               0               0               0               0              46               0               0
+shoulder_press                 0               0               0               0               1               0              28               1
+squat                          0               0               0               0               0               0               0              51
+
+CLASSIFICATION REPORT
+
+Class                Precision      Recall    F1-score    Accuracy   Support
+----------------------------------------------------------------------------
+curl                    1.0000      0.9333      0.9655      0.9333        60
+deadlift                1.0000      0.9259      0.9615      0.9259        27
+lunge                   0.9545      1.0000      0.9767      1.0000        21
+plank                   0.9844      0.9692      0.9767      0.9692        65
+pullup                  0.9444      1.0000      0.9714      1.0000        34
+pushup                  0.9583      1.0000      0.9787      1.0000        46
+shoulder_press          1.0000      0.9333      0.9655      0.9333        30
+squat                   0.9273      1.0000      0.9623      1.0000        51
+----------------------------------------------------------------------------
+macro avg               0.9711      0.9702      0.9698          --       334
+weighted avg            0.9716      0.9701      0.9700          --       334
+
+OVERALL REAL ACCURACY: 97.01%
