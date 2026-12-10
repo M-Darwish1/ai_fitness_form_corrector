@@ -505,8 +505,3 @@ The project has evolved from an initial Computer Vision prototype into a multi-c
 - Azure-hosted Web Demonstration.
 
 ---
-
-\<p align="center">
-&#x20; \<strong>AI Fitness Form Corrector\</strong>\<br>
-&#x20; Making fitness training smarter through Computer Vision and Artificial Intelligence.
-\</p>
