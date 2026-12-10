@@ -1,0 +1,25 @@
+services:
+  website:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      COACH_LLM_BASE_URL: "${COACH_LLM_BASE_URL:-http://ollama:11434/v1}"
+      COACH_LLM_MODEL: "${COACH_LLM_MODEL:-llama3.2:1b}"
+      COACH_LLM_API_KEY: "${COACH_LLM_API_KEY:-ollama}"
+      COACH_LLM_FALLBACK_URL: "${COACH_LLM_FALLBACK_URL:-}"
+      COACH_LLM_FALLBACK_MODEL: "${COACH_LLM_FALLBACK_MODEL:-llama3.2:1b}"
+      COACH_LOG: /var/lib/form-corrector/workout_log.json
+      COACH_REFERENCES: /var/lib/form-corrector/references.json
+      COACH_PROFILE_DB: /var/lib/form-corrector/coach_profile.db
+    volumes:
+      - coach-data:/var/lib/form-corrector
+  ollama:
+    image: ollama/ollama
+    profiles: [local-model]
+    volumes:
+      - ollama-models:/root/.ollama
+
+volumes:
+  coach-data:
+  ollama-models:

@@ -1,0 +1,10 @@
+<resources>
+    <string name="live_coach">تصحيح التمرين</string>
+    <string name="coach_chat">شات الأسيستنت</string>
+    <string name="training_programs">برامج التمرين</string>
+    <string name="open_browser">افتح في المتصفح</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="load_failed">تعذّر فتح التطبيق. راجع اتصال الإنترنت وحاول تاني.</string>
+    <string name="webview_unavailable">مكوّن عرض الويب في Android غير متاح. افتح التطبيق في المتصفح.</string>
+    <string name="browser_unavailable">مفيش متصفح متوافق متاح.</string>
+</resources>

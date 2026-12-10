@@ -1,0 +1,18 @@
+<resources>
+    <string-array name="mobile_tabs">
+        <item>Home</item>
+        <item>Camera</item>
+        <item>Chat</item>
+        <item>More</item>
+    </string-array>
+    <string-array name="mobile_more">
+        <item>Programs</item>
+        <item>Exercise library</item>
+        <item>Learn</item>
+        <item>Model</item>
+        <item>Devices</item>
+        <item>Calendar</item>
+        <item>Settings</item>
+        <item>@string/open_browser</item>
+    </string-array>
+</resources>

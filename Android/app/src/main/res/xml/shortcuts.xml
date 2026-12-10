@@ -1,0 +1,23 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="live_coach" android:enabled="true"
+        android:icon="@drawable/ic_form_corrector" android:shortcutShortLabel="@string/live_coach">
+        <intent android:action="android.intent.action.VIEW"
+            android:targetPackage="com.aiformcorrector.android"
+            android:targetClass="com.aiformcorrector.android.MainActivity"
+            android:data="https://ai-form-corrector-eui.azurewebsites.net/coach" />
+    </shortcut>
+    <shortcut android:shortcutId="coach_chat" android:enabled="true"
+        android:icon="@drawable/ic_form_corrector" android:shortcutShortLabel="@string/coach_chat">
+        <intent android:action="android.intent.action.VIEW"
+            android:targetPackage="com.aiformcorrector.android"
+            android:targetClass="com.aiformcorrector.android.MainActivity"
+            android:data="https://ai-form-corrector-eui.azurewebsites.net/chat" />
+    </shortcut>
+    <shortcut android:shortcutId="training_programs" android:enabled="true"
+        android:icon="@drawable/ic_form_corrector" android:shortcutShortLabel="@string/training_programs">
+        <intent android:action="android.intent.action.VIEW"
+            android:targetPackage="com.aiformcorrector.android"
+            android:targetClass="com.aiformcorrector.android.MainActivity"
+            android:data="https://ai-form-corrector-eui.azurewebsites.net/programs" />
+    </shortcut>
+</shortcuts>

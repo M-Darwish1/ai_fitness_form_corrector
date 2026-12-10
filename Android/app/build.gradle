@@ -1,0 +1,15 @@
+plugins {
+    id 'com.android.application' version '8.10.1'
+}
+android {
+    namespace 'com.aiformcorrector.android'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.aiformcorrector.android'
+        minSdk 24
+        targetSdk 35
+        versionCode 3
+        versionName '1.0.2'
+    }
+}

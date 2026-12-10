@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">AI Form Corrector</string>
+    <string name="start_url" translatable="false">https://ai-form-corrector-eui.azurewebsites.net/dashboard</string>
+    <string name="asset_statements" translatable="false">[{\"relation\":[\"delegate_permission/common.handle_all_urls\"],\"target\":{\"namespace\":\"web\",\"site\":\"https://ai-form-corrector-eui.azurewebsites.net\"}}]</string>
+    <string name="live_coach">Live Coach</string>
+    <string name="coach_chat">Coach Chat</string>
+    <string name="training_programs">Training Programs</string>
+    <string name="open_browser">Open in browser</string>
+    <string name="retry">Retry</string>
+    <string name="load_failed">Could not load AI Form Corrector. Check your connection and try again.</string>
+    <string name="webview_unavailable">The Android web component is unavailable. Open the app in a browser.</string>
+    <string name="browser_unavailable">No compatible browser is available.</string>
+</resources>

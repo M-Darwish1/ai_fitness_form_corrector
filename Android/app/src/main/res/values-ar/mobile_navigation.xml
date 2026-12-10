@@ -1,0 +1,18 @@
+<resources>
+    <string-array name="mobile_tabs">
+        <item>الرئيسية</item>
+        <item>الكاميرا</item>
+        <item>الشات</item>
+        <item>المزيد</item>
+    </string-array>
+    <string-array name="mobile_more">
+        <item>برامج التمرين</item>
+        <item>مكتبة التمارين</item>
+        <item>تعلّم</item>
+        <item>المودل</item>
+        <item>الأجهزة</item>
+        <item>التقويم</item>
+        <item>الإعدادات</item>
+        <item>@string/open_browser</item>
+    </string-array>
+</resources>
