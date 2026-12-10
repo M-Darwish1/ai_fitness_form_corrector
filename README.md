@@ -7,7 +7,6 @@
 <p align="center">
   <a href="https://ai-form-corrector-eui.azurewebsites.net/">🌐 Live Demo</a> •
 </p>
----
 
 ## 📌 Project Overview
 
